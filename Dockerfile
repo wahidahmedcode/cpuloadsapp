@@ -22,7 +22,7 @@ FROM nginx:alpine
 # Vite builds into the 'dist' directory by default
 COPY --from=builder /app/dist /usr/share/nginx/html
 
-# Expose port 80
+# Expose port 3000
 EXPOSE 3000
 
 # Start Nginx
