@@ -60,4 +60,4 @@ jobs:
           context: .
           push: true
           # Make sure to update the image name if needed
-          tags: ${{ secrets.DOCKERHUB_USERNAME }}/archa-simulator:latest
+          tags: ${{ secrets.DOCKERHUB_USERNAME }}/cpuloadsapp:latest
